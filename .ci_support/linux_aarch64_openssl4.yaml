@@ -1,0 +1,34 @@
+DOCKER_PLATFORM:
+- linux/aarch64
+c_compiler:
+- gcc
+c_compiler_version:
+- '15'
+c_stdlib:
+- sysroot
+c_stdlib_version:
+- '2.17'
+channel_sources:
+- conda-forge
+channel_targets:
+- conda-forge main
+docker_image:
+- quay.io/condaforge/linux-anvil-aarch64:alma10
+krb5:
+- '1.22'
+libcurl:
+- '8'
+libpsl:
+- '0.23'
+libssh2:
+- '1'
+openssl:
+- '4'
+perl:
+- 5.32.1
+target_platform:
+- linux-aarch64
+zlib:
+- '1'
+zstd:
+- '1.6'
